@@ -1,61 +1,35 @@
-# Modernize your legacy code with GitHub Copilot
+<div align="center">
 
-## Account Management System
+# 🎉 Congratulations adibptd! 🎉
 
-The original COBOL application manages one account for the lifetime of the
-process. It starts at **1,000.00** and offers four menu choices: view balance,
-credit, debit, and exit. A debit is rejected when it exceeds the balance.
-The balance has six whole digits and two fractional digits; credits wrap at
-1,000,000.00, as in the COBOL field. There are no account records, deletion
-operations, transaction history, or persistent storage.
+<img src="https://octodex.github.com/images/welcometocat.png" height="200px" />
 
-The Node.js modernization retains those rules using integer cents. Enter
-non-negative amounts with up to six whole digits and two decimal places.
-Invalid input is rejected rather than relying on COBOL's input conversion.
-Both interfaces ask for confirmation before submitting a transaction and
-provide a ledger of successful credits and debits, newest first. The browser
-uses popups for confirmation and transaction results. The ledger, like the
-balance, is held in memory and resets when its process restarts. If a
-transaction response is lost, refresh and review the ledger before retrying:
-the server may already have processed it.
+### 🌟 You've successfully completed the exercise! 🌟
 
-### Run
+## 🚀 Share Your Success!
 
-Requires Node.js 20 or newer. There are no external dependencies.
+**Show off your new skills and inspire others!**
 
-```sh
-npm start       # terminal menu
-npm run web     # account details at http://127.0.0.1:3000
-npm test        # unit, API, terminal and browser interaction tests
-```
+<a href="https://twitter.com/intent/tweet?text=I%20just%20completed%20the%20%22Modernize%20your%20legacy%20code%20with%20GitHub%20Copilot%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhackathon-blue-snake-13%2F01-modernize%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Share%20on%20X-1da1f2?style=for-the-badge&logo=x&logoColor=white" alt="Share on X" />
+</a>
+<a href="https://bsky.app/intent/compose?text=I%20just%20completed%20the%20%22Modernize%20your%20legacy%20code%20with%20GitHub%20Copilot%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhackathon-blue-snake-13%2F01-modernize%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Share%20on%20Bluesky-0085ff?style=for-the-badge&logo=bluesky&logoColor=white" alt="Share on Bluesky" />
+</a>
+<a href="https://www.linkedin.com/feed/?shareActive=true&text=I%20just%20completed%20the%20%22Modernize%20your%20legacy%20code%20with%20GitHub%20Copilot%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhackathon-blue-snake-13%2F01-modernize%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Share%20on%20LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Share on LinkedIn" />
+</a>
 
-Set `PORT` to change the browser server port. The server binds to localhost and
-is intended for local use, not deployment as a multi-user banking service.
-Each terminal invocation has its own account; all browser clients connected to
-one server share a separate account. Both reset to 1,000.00 when their process
-restarts. The original source remains in `src/cobol`.
+### 🎯 What's Next?
 
-The [Node.js data flow](docs/NODEJS.md) and [stakeholder test plan](docs/NODEJS_TESTPLAN.md)
-document the modernized application alongside the separate legacy documentation.
-The root commands above run `src/modernized-accounting`; the separate
-`src/accounting` directory contains another Node.js conversion.
+**Keep the momentum going!**
 
-### Modernization phases
+[![](https://img.shields.io/badge/Return%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/hackathon-blue-snake-13/01-modernize/issues/1)
+[![GitHub Skills](https://img.shields.io/badge/Explore%20GitHub%20Skills-000000?style=for-the-badge&logo=github&logoColor=white)](https://learn.github.com/skills)
 
-1. Analyze and run the COBOL application to establish the existing rules.
-2. Implement the shared Node.js account logic and legacy-style terminal menu.
-3. Add a browser account detail page, confirmations, loading and error feedback.
-4. Verify account rules and both interfaces with automated tests.
+*There's no better way to learn than building things!* 🚀
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
-
-Hey Edmund-Kueh!
-
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
-
-Remember, it's self-paced so feel free to take a break! ☕️
-
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/hackathon-blue-snake-13/01-modernize/issues/1)
+</div>
 
 ---
 
