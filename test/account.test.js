@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createAccount, parseAmount } from '../src/accounting/account.js';
+import { createAccount, parseAmount } from '../src/modernized-accounting/account.js';
 
 test('preserves balance, credit, exact debit and insufficient funds', () => {
   const account = createAccount();

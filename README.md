@@ -37,6 +37,8 @@ restarts. The original source remains in `src/cobol`.
 
 The [Node.js data flow](docs/NODEJS.md) and [stakeholder test plan](docs/NODEJS_TESTPLAN.md)
 document the modernized application alongside the separate legacy documentation.
+The root commands above run `src/modernized-accounting`; the separate
+`src/accounting` directory contains another Node.js conversion.
 
 ### Modernization phases
 

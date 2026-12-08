@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';
-import { createAccountServer } from '../src/accounting/server.js';
+import { createAccountServer } from '../src/modernized-accounting/server.js';
 
 test('web API exposes a shared in-memory account and validates submissions', async t => {
   const server = createAccountServer();
@@ -52,7 +52,7 @@ test('web API exposes a shared in-memory account and validates submissions', asy
 });
 
 test('terminal confirms transactions and preserves the menu flow', async () => {
-  const child = spawn(process.execPath, ['src/accounting/cli.js'], { stdio: ['pipe', 'pipe', 'pipe'] });
+  const child = spawn(process.execPath, ['src/modernized-accounting/cli.js'], { stdio: ['pipe', 'pipe', 'pipe'] });
   let output = '';
   child.stdout.setEncoding('utf8').on('data', chunk => { output += chunk; });
   child.stderr.setEncoding('utf8').on('data', chunk => { output += chunk; });

@@ -7,8 +7,8 @@
     "node": ">=20"
   },
   "scripts": {
-    "start": "node src/accounting/cli.js",
-    "web": "node src/accounting/web.js",
+    "start": "node src/modernized-accounting/cli.js",
+    "web": "node src/modernized-accounting/web.js",
     "test": "node --test"
   }
 }

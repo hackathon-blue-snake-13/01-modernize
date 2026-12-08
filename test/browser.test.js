@@ -53,7 +53,7 @@ test('browser ledger and custom dialogs handle cancellation, errors and successf
       rejectFetch = reject;
     });
   };
-  const source = await readFile(new URL('../src/accounting/public/app.js', import.meta.url), 'utf8');
+  const source = await readFile(new URL('../src/modernized-accounting/public/app.js', import.meta.url), 'utf8');
   runInNewContext(source, {
     document: { querySelector: selector => elements[selector], createElement },
     fetch
