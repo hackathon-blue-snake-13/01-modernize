@@ -1,0 +1,47 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Student Account Management System",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/accounting/index.js",
+      "cwd": "${workspaceFolder}/src/accounting",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"],
+      "internalConsoleOptions": "neverOpen",
+      "env": {
+        "NODE_ENV": "development"
+      },
+      "args": []
+    },
+    {
+      "name": "Run Tests",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/accounting/node_modules/.bin/jest",
+      "cwd": "${workspaceFolder}/src/accounting",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"],
+      "internalConsoleOptions": "neverOpen",
+      "args": ["--runInBand", "--watch"]
+    },
+    {
+      "name": "Debug Tests",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/accounting/node_modules/.bin/jest",
+      "cwd": "${workspaceFolder}/src/accounting",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"],
+      "internalConsoleOptions": "neverOpen",
+      "args": ["--runInBand", "--no-coverage"]
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Debug App & Tests",
+      "configurations": ["Student Account Management System", "Debug Tests"]
+    }
+  ]
+}
