@@ -1,0 +1,31 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #17243b;
+  background: #f1f5f9;
+}
+body { margin: 0; }
+main { max-width: 680px; padding: 2rem 1rem; margin: auto; }
+h1 { margin: .25rem 0; }
+h2 { font-size: 1.15rem; margin-top: 0; }
+.eyebrow { color: #385e91; font-weight: 700; }
+.card { background: white; border: 1px solid #d5deea; border-radius: .75rem; padding: 1.5rem; margin: 1rem 0; }
+.balance { font-size: 2.5rem; font-weight: 700; margin: .5rem 0; font-variant-numeric: tabular-nums; }
+.hint { color: #52647a; font-size: .9rem; }
+label { display: block; font-weight: 600; margin: 1rem 0 .4rem; }
+input, select, button { font: inherit; padding: .65rem; border: 1px solid #9aacc2; border-radius: .35rem; }
+input, select { box-sizing: border-box; width: 100%; }
+button { background: #174b84; color: white; border-color: #174b84; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #7bb9ff; outline-offset: 2px; }
+#message:not(:empty), #loading:not([hidden]) { padding: .75rem; background: #e4edf8; border-radius: .35rem; }
+.table-container { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: .75rem .5rem; border-bottom: 1px solid #d5deea; text-align: left; white-space: nowrap; }
+th:nth-child(n+3), td:nth-child(n+3) { text-align: right; }
+.credit { color: #08733d; font-weight: 700; }
+.debit { color: #bd2430; font-weight: 700; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+dialog { max-width: min(28rem, calc(100% - 3rem)); border: 1px solid #d5deea; border-radius: .75rem; padding: 1.5rem; box-shadow: 0 1rem 3rem #17243b40; color: inherit; }
+dialog::backdrop { background: #17243b99; }
+.dialog-actions { display: flex; justify-content: flex-end; gap: .75rem; margin-top: 1.5rem; }
+.secondary { color: #174b84; background: white; }

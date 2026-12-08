@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Account Management System</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Account Management System</p>
+      <h1>Account details</h1>
+      <p>View your balance or submit a credit or debit.</p>
+    </header>
+    <section class="card" aria-labelledby="balance-heading">
+      <h2 id="balance-heading">Current balance</h2>
+      <p id="balance" class="balance">—</p>
+      <p class="hint">This account is held in memory and resets when the server restarts.</p>
+      <button id="refresh" type="button">Refresh balance</button>
+    </section>
+    <section class="card" aria-labelledby="transaction-heading">
+      <h2 id="transaction-heading">Make a transaction</h2>
+      <form id="transaction">
+        <label for="operation">Operation</label>
+        <select id="operation" name="operation">
+          <option value="credit">Credit account</option>
+          <option value="debit">Debit account</option>
+        </select>
+        <label for="amount">Amount</label>
+        <input id="amount" name="amount" type="text" inputmode="decimal" autocomplete="off" placeholder="0.00" required pattern="[0-9]{1,6}(\.[0-9]{1,2})?" aria-describedby="amount-help">
+        <p id="amount-help" class="hint">Enter 0.00 to 999999.99, with up to two decimal places.</p>
+        <button type="submit">Review transaction</button>
+      </form>
+    </section>
+    <section class="card" aria-labelledby="ledger-heading">
+      <h2 id="ledger-heading">Transaction ledger</h2>
+      <p class="hint">Most recent first. Transactions are held in memory for this server session.</p>
+      <p id="empty-ledger">No transactions yet.</p>
+      <div class="table-container">
+        <table id="ledger" hidden>
+          <caption class="sr-only">Account transactions</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Type</th><th scope="col">Amount</th><th scope="col">Balance</th></tr></thead>
+          <tbody id="ledger-entries"></tbody>
+        </table>
+      </div>
+    </section>
+    <p id="loading" role="status" hidden>Processing…</p>
+    <p id="message" role="status" aria-live="polite"></p>
+  </main>
+  <dialog id="confirmation" aria-labelledby="confirmation-title" aria-describedby="confirmation-text">
+    <h2 id="confirmation-title">Confirm transaction</h2>
+    <p id="confirmation-text"></p>
+    <form method="dialog" class="dialog-actions">
+      <button value="cancel" class="secondary" autofocus>Cancel</button>
+      <button value="confirm">Confirm</button>
+    </form>
+  </dialog>
+  <dialog id="notice" aria-labelledby="notice-title" aria-describedby="notice-text">
+    <h2 id="notice-title"></h2>
+    <p id="notice-text"></p>
+    <form method="dialog" class="dialog-actions">
+      <button autofocus>OK</button>
+    </form>
+  </dialog>
+</body>
+</html>
