@@ -1,0 +1,30 @@
+{
+  "name": "student-account-system",
+  "version": "1.0.0",
+  "description": "Student Account Management System - Node.js migration from COBOL legacy application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [
+    "accounting",
+    "student-accounts",
+    "balance-management",
+    "modernization"
+  ],
+  "author": "Copilot",
+  "license": "MIT",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
