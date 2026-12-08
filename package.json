@@ -1,0 +1,14 @@
+{
+  "name": "account-management-modernized",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/accounting/cli.js",
+    "web": "node src/accounting/web.js",
+    "test": "node --test"
+  }
+}
