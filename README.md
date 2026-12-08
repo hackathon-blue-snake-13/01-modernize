@@ -35,6 +35,9 @@ Each terminal invocation has its own account; all browser clients connected to
 one server share a separate account. Both reset to 1,000.00 when their process
 restarts. The original source remains in `src/cobol`.
 
+The [Node.js data flow](docs/NODEJS.md) and [stakeholder test plan](docs/NODEJS_TESTPLAN.md)
+document the modernized application alongside the separate legacy documentation.
+
 ### Modernization phases
 
 1. Analyze and run the COBOL application to establish the existing rules.

@@ -7,7 +7,7 @@ resets when its process restarts. There is no deletion operation.
 Successful transactions are recorded in an in-memory ledger for the same
 process; cancelled and rejected transactions are not recorded.
 
-For stakeholder validation, see the [test plan](./TESTPLAN.md).
+For stakeholder validation, see the [Node.js and COBOL test plan](./NODEJS_TESTPLAN.md).
 
 ## Sequence diagram
 
